@@ -1,0 +1,7 @@
+# Ignorar pasta de saída
+output/
+
+# Ignorar arquivos compilados
+*.o
+*.exe
+*.out
